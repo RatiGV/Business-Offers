@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="assets/css/style.css?v=1">
+<link rel="stylesheet" href="assets/css/style.css?v=2">
 <script>
 (function () {
   try {
@@ -69,7 +69,7 @@
       <p class="hero__lead">სმარტ აკადემიასთან პარტნიორობა თქვენს კომპანიას აძლევს წვდომას მოტივირებულ კადრებზე, თანამშრომლებს - სპეციალურ პირობებს სწავლაზე, ბრენდს კი - ხილვადობას ჩვენს სტუდენტებსა და აუდიტორიაში.</p>
       <div class="hero__actions">
         <a class="btn btn--primary" href="#benefits">შეთავაზებების ნახვა</a>
-        <a class="btn btn--soft" href="#contact">დაგვიკავშირდით</a>
+        <a class="btn btn--soft" href="#apply">დაგვიკავშირდით</a>
       </div>
     </div>
   </section>
@@ -163,6 +163,28 @@
       </ol>
     </div>
   </section>
+  <section class="section section--tight" id="apply">
+    <div class="container">
+      <div class="lead">
+        <div class="lead__intro">
+          <h2 class="lead__title caps">გამოგვიგზავნეთ მოთხოვნა</h2>
+          <p>შეავსეთ ფორმა და სმარტ აკადემიის გუნდი მალე დაგიკავშირდებათ თანამშრომლობის დეტალების განსახილველად.</p>
+        </div>
+        <form class="lead__form" id="leadForm" novalidate>
+          <label class="field"><span>კომპანიის დასახელება</span><input type="text" name="company" autocomplete="organization" required maxlength="160"></label>
+          <label class="field"><span>სახელი და გვარი</span><input type="text" name="name" autocomplete="name" required maxlength="120"></label>
+          <label class="field"><span>პოზიცია</span><input type="text" name="position" autocomplete="organization-title" maxlength="120"></label>
+          <label class="field"><span>ტელეფონი</span><input type="tel" name="phone" autocomplete="tel" inputmode="tel" required maxlength="40"></label>
+          <label class="field"><span>ელ. ფოსტა</span><input type="email" name="email" autocomplete="email" required maxlength="160"></label>
+          <label class="field"><span>რომელი მიმართულება გაინტერესებთ?</span><select name="interest" required><option value="">აირჩიეთ მიმართულება</option><option value="ყველა მიმართულება">ყველა მიმართულება</option><option value="ტალანტები და დასაქმება">ტალანტები და დასაქმება</option><option value="თქვენი გუნდისთვის">თქვენი გუნდისთვის</option><option value="ბრენდი და ხილვადობა">ბრენდი და ხილვადობა</option><option value="სოციალური პასუხისმგებლობა">სოციალური პასუხისმგებლობა</option></select></label>
+          <label class="field field--full"><span>კომენტარი</span><textarea name="message" rows="4" maxlength="2000"></textarea></label>
+          <input type="text" name="website" class="lead__hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="btn btn--primary lead__submit" type="submit">მოთხოვნის გაგზავნა</button>
+          <p class="lead__msg" id="leadMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
   <section class="section section--tight" id="contact">
     <div class="container">
       <div class="contact">
@@ -207,5 +229,6 @@
   </div>
 </footer>
 <script src="assets/js/app.js"></script>
+<script src="assets/js/form.js?v=1"></script>
 </body>
 </html>
