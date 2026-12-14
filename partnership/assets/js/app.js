@@ -9,7 +9,7 @@
   function updateToggleLabel() {
     btn.setAttribute('aria-label', currentTheme() === 'dark' ? 'ღია თემაზე გადართვა' : 'მუქ თემაზე გადართვა');
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', currentTheme() === 'dark' ? '#111315' : '#2EA3E3');
+    if (meta) meta.setAttribute('content', currentTheme() === 'dark' ? '#111315' : '#0592AB');
   }
   btn.addEventListener('click', function () {
     var next = currentTheme() === 'dark' ? 'light' : 'dark';
